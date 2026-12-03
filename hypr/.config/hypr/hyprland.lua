@@ -73,6 +73,7 @@ hl.bind(mod .. " + Return", hl.dsp.exec_cmd(terminal))
 hl.bind(mod .. " + Space",  hl.dsp.exec_cmd(menu))
 hl.bind(mod .. " + E",      hl.dsp.exec_cmd("thunar"))
 hl.bind(mod .. " + L",      hl.dsp.exec_cmd("hyprlock"))
+hl.bind(mod .. " + S",      hl.dsp.exec_cmd("hyprshot -m region"))
 hl.bind(mod .. " + B",      hl.dsp.exec_cmd(browser .. ' --profile "/home/tj/.config/mozilla/firefox/fsijcvup.default-release"'))
 hl.bind(mod .. " + W",      hl.dsp.exec_cmd(browser .. ' --profile "/home/tj/.config/mozilla/firefox/2IwHkiBe.Profile 1"'))
 
