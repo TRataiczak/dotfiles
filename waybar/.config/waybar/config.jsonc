@@ -7,7 +7,7 @@
   "modules-right": ["cpu", "memory", "pulseaudio", "network", "bluetooth", "tray"],
   "hyprland/workspaces": { "format": "{id}" },
   "clock": {
-    "format": "{:%a %d %b  %H:%M}",
+    "format": "{:%a %d %b  %I:%M %p}",
     "tooltip-format": "{calendar}"
   },
   "cpu": { "format": "cpu {usage}%", "interval": 5 },
