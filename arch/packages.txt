@@ -11,7 +11,6 @@ btrfs-progs
 claude-desktop
 cliphist
 discord
-dnsmasq
 efibootmgr
 fastfetch
 firefox
@@ -19,6 +18,7 @@ freerdp
 fuzzel
 git
 gnome-keyring
+gnome-themes-extra
 greetd
 greetd-tuigreet
 grim
@@ -28,11 +28,12 @@ hyprland
 hyprlock
 hyprpaper
 hyprpolkitagent
+hyprshot
 kitty
+less
 lib32-mesa
 lib32-vulkan-radeon
 libpulse
-libvirt
 linux
 linux-firmware
 lvm2
@@ -52,7 +53,6 @@ pipewire-pulse
 powershell-bin
 prismlauncher
 python-pip
-qemu-desktop
 qt5-wayland
 qt6-wayland
 remmina
@@ -63,11 +63,10 @@ sshpass
 steam
 stow
 sudo
-swtpm
+teams-for-linux-bin
 thunar
 ttf-jetbrains-mono-nerd
 vim
-virt-manager
 visual-studio-code-bin
 vulkan-radeon
 waybar
@@ -78,5 +77,4 @@ xdg-desktop-portal-gtk
 xdg-desktop-portal-hyprland
 xdg-user-dirs
 yay-bin
-yay-bin-debug
 zram-generator
