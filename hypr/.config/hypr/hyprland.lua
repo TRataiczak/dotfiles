@@ -11,25 +11,24 @@ local main     = "DP-2"  -- landscape, in front
 
 -- Portrait is 1440 wide once rotated, so the main screen starts at x = 1440
 -- If the portrait screen is upside down, change transform 1 to 3
-hl.monitor({ output = portrait, mode = "preferred", position = "0x0",    scale = 1, transform = 1 })
-hl.monitor({ output = main,     mode = "preferred", position = "1440x560", scale = 1 })
+hl.monitor({ output = portrait, mode = "preferred", position = "0x0", scale = 1, transform = 1 })
+hl.monitor({ output = main, mode = "preferred", position = "1440x560", scale = 1 })
 
 ------------------ WORKSPACES ----------------
 for i = 1, 5 do
     hl.workspace_rule({ workspace = tostring(i), monitor = main, default = (i == 1) })
 end
 for i = 6, 10 do
-    hl.workspace_rule({ workspace = tostring(i), monitor = portrait, default = (i == 6),
-        layout = "scrolling", layout_opts = { direction = "down" } })
+    hl.workspace_rule({ workspace = tostring(i), monitor = portrait, default = (i == 6)})
 end
-
-hl.config({ scrolling = { column_width = 0.333 } })
 
 hl.window_rule({
     name  = "suppress-maximize-events",
     match = { class = ".*" },
     suppress_event = "maximize",
 })
+
+hl.window_rule({ match = { class = "^(Spotify)$" }, workspace = "10 silent" })
 ------------------ ENVIRONMENT ---------------
 hl.env("XCURSOR_SIZE", "24")
 hl.env("GTK_THEME", "Adwaita:dark")
