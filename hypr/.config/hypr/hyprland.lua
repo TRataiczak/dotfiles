@@ -29,6 +29,7 @@ hl.window_rule({
 })
 
 hl.window_rule({ match = { class = "^(Spotify)$" }, workspace = "10 silent" })
+hl.window_rule({ match = { class = "^(discord)$" }, workspace = "9 silent" })
 ------------------ ENVIRONMENT ---------------
 hl.env("XCURSOR_SIZE", "24")
 hl.env("GTK_THEME", "Adwaita:dark")
