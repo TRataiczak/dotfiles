@@ -21,7 +21,6 @@ gnome-keyring
 gnome-themes-extra
 greetd
 greetd-tuigreet
-grim
 gst-plugin-pipewire
 hypridle
 hyprland
@@ -53,16 +52,12 @@ python-pip
 qt5-wayland
 qt6-wayland
 remmina
-seahorse
-slurp
 spotify
 sshpass
 stow
 sudo
-teams-for-linux-bin
 thunar
 ttf-jetbrains-mono-nerd
-vim
 visual-studio-code-bin
 vulkan-radeon
 waybar
