@@ -83,10 +83,6 @@ hl.bind(mod .. " + F", hl.dsp.window.fullscreen())  -- check with configerrors
 hl.bind(mod .. " + SHIFT + E", hl.dsp.exit())
 hl.bind(mod .. " + M", hl.dsp.layout("addmaster"))
 
--- Screenshots
-hl.bind("Print",         hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
-hl.bind("SHIFT + Print", hl.dsp.exec_cmd("grim - | wl-copy"))
-
 -- Focus and move: Super+arrows focus, Super+Shift+arrows move (works across monitors)
 for _, dir in ipairs({ "left", "right", "up", "down" }) do
     hl.bind(mod .. " + " .. dir,             hl.dsp.focus({ direction = dir }))
