@@ -13,7 +13,6 @@ cliphist
 discord
 efibootmgr
 fastfetch
-firefox
 freerdp
 fuzzel
 git
@@ -68,4 +67,5 @@ xdg-desktop-portal-gtk
 xdg-desktop-portal-hyprland
 xdg-user-dirs
 yay-bin
+zen-browser-bin
 zram-generator
