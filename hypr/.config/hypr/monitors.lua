@@ -4,8 +4,8 @@
 -- Copy each "description:" line, leave off the "(DP-5)" part at the end, and
 -- paste it after "desc:" below. Until then both screens work, just unrotated.
 --   example: local main = "desc:Dell Inc. DELL S2721DGF ABC1234"
-local portrait = ""  -- left screen, rotated
-local main     = ""  -- landscape, in front
+local portrait = "DP-2"  -- left screen, rotated
+local main     = "DP-1"  -- landscape, in front
 
 -- Any screen without its own rule: a projector, a TV, or a desk monitor above
 -- that hasn't been filled in yet.
