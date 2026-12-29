@@ -69,7 +69,7 @@ hl.config({
     input = {
         touchpad = {
             scroll_factor = 0.4,
-            natural_scroll = true,        -- scrolls like a Mac or iPad
+            natural_scroll = false,        -- scrolls like a Mac or iPad
             tap_to_click = true,
             clickfinger_behavior = true,  -- two-finger press = right click
             disable_while_typing = true,
