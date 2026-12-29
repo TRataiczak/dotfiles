@@ -1,0 +1,9 @@
+# Only installed when the machine has a battery.
+bolt
+brightnessctl
+fwupd
+intel-media-driver
+intel-ucode
+power-profiles-daemon
+sof-firmware
+vulkan-intel

@@ -1,4 +1,13 @@
-/* One colour throughout: grey text on black, white for what's active */
+/* Grey on black, white for what's active, red only when something needs you */
+@define-color bg       #000000;
+@define-color hover    #111111;
+@define-color divider  #222222;
+@define-color border   #333333;
+@define-color dim      #777777;
+@define-color text     #bbbbbb;
+@define-color bright   #ffffff;
+@define-color alert    #b86b6b;
+
 * {
   font-family: "JetBrainsMono Nerd Font";
   font-size: 13px;
@@ -8,31 +17,45 @@
 }
 
 window#waybar {
-  background: #000000;
-  color: #bbbbbb;
+  background: @bg;
+  color: @text;
+}
+
+/* Every module on the right gets this, including ones added later */
+.modules-right > widget > * {
+  padding: 0 10px;
+  color: @text;
+}
+.modules-right > widget:not(:first-child) > * {
+  border-left: 1px solid @divider;
 }
 
 #workspaces button {
-  color: #555555;
+  color: @dim;
   padding: 0 8px;
   background: transparent;
+  box-shadow: none;
+  text-shadow: none;
 }
-#workspaces button.active { color: #ffffff; }
-#workspaces button:hover { background: #111111; }
+#workspaces button.active { color: @bright; }
+#workspaces button.urgent { color: @alert; }
+#workspaces button:hover  { background: @hover; }
 
-#clock { color: #ffffff; }
+#clock { color: @bright; }
 
-#cpu, #memory, #pulseaudio, #network, #bluetooth, #tray {
-  padding: 0 10px;
-  color: #bbbbbb;
+/* Things that are off */
+.modules-right > widget > #pulseaudio.muted,
+.modules-right > widget > #network.disconnected {
+  color: @dim;
 }
 
-/* Thin divider between right-hand modules */
-#memory, #pulseaudio, #network, #bluetooth, #tray {
-  border-left: 1px solid #222222;
-}
+/* Battery colours need "states" with "critical" set in the config */
+.modules-right > widget > #battery.charging { color: @bright; }
+.modules-right > widget > #battery.critical:not(.charging) { color: @alert; }
 
 tooltip {
-  background: #000000;
-  border: 1px solid #333333;
+  background: @bg;
+  border: 1px solid @border;
+  border-radius: 6px;
 }
+tooltip label { color: @text; }

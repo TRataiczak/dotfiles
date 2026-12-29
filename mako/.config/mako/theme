@@ -1,0 +1,17 @@
+# Style only
+font=JetBrainsMono Nerd Font 11
+background-color=#000000f2
+text-color=#bbbbbb
+border-color=#333333
+progress-color=over #222222
+border-size=1
+border-radius=6
+padding=12
+
+[urgency=low]
+text-color=#777777
+
+[urgency=critical]
+border-color=#b86b6b
+text-color=#ffffff
+default-timeout=0

@@ -1,0 +1,87 @@
+# Base
+base-devel
+btrfs-progs
+efibootmgr
+git
+less
+linux
+linux-firmware
+man-db
+man-pages
+nano
+openssh
+pacman-contrib
+stow
+zram-generator
+
+# Desktop
+cliphist
+fuzzel
+greetd
+greetd-tuigreet
+hypridle
+hyprland
+hyprland-guiutils
+hyprlock
+hyprpolkitagent
+hyprshot
+kitty
+mako
+qt5-wayland
+qt6-wayland
+waybar
+wl-clipboard
+xdg-desktop-portal-gtk
+xdg-desktop-portal-hyprland
+xdg-user-dirs
+xdg-utils
+
+# Look
+gnome-themes-extra
+noto-fonts
+noto-fonts-emoji
+nwg-look
+ttf-jetbrains-mono-nerd
+
+# Files
+gvfs
+gvfs-smb
+thunar
+thunar-volman
+tumbler
+
+# Sound, network, Bluetooth
+blueman
+bluez
+bluez-utils
+gst-plugin-pipewire
+network-manager-applet
+networkmanager
+pavucontrol
+pipewire
+pipewire-alsa
+pipewire-jack
+pipewire-pulse
+playerctl
+ufw
+wireplumber
+
+# Apps
+1password
+actual-bin
+claude-desktop
+discord
+freerdp
+gnome-keyring
+remmina
+spotify
+visual-studio-code-bin
+zen-browser-bin
+
+# Work and tools
+ansible
+fastfetch
+powershell-bin
+shellcheck
+sshpass
+uv

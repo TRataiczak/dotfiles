@@ -4,7 +4,7 @@
   "spacing": 0,
   "modules-left": ["hyprland/workspaces"],
   "modules-center": ["clock"],
-  "modules-right": ["cpu", "memory", "pulseaudio", "network", "bluetooth", "tray"],
+  "modules-right": ["cpu", "memory", "pulseaudio", "network", "bluetooth", "battery", "tray"],
   "hyprland/workspaces": { "format": "{id}" },
   "clock": {
     "format": "{:%a %d %b  %I:%M %p}",
@@ -29,6 +29,12 @@
     "format-disabled": "",
     "format-connected": "bt {num_connections}",
     "on-click": "blueman-manager"
+  },
+  "battery": {
+    "states": { "critical": 15 },
+    "format": "bat {capacity}%",
+    "format-charging": "bat {capacity}%+",
+    "tooltip-format": "{timeTo}"
   },
   "tray": { "spacing": 8 }
 }
